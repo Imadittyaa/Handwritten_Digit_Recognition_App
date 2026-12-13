@@ -86,8 +86,9 @@ streamlit run app.py
 | 9 | 1,009 | 993 | 98.41% | 5 (7), 4 (3), 7 (3), 1 (2) |
 
 ### App desktop and result
-<img width="1366" height="768" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/7ccabb65-9d17-4410-aa8a-bb60a5166667" />
-<img width="1366" height="768" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/e2c3cb2a-6314-47d1-8d7b-76c93c5874f2" />
+<img width="1366" height="768" alt="Screenshot (61)" src="https://github.com/user-attachments/assets/3bbb5d2f-eaf5-498a-bc88-ed286774f1ae" />
+<img width="1366" height="768" alt="Screenshot (60)" src="https://github.com/user-attachments/assets/9522c290-578e-4fbe-b51a-77d24c2cba0c" />
+
 
 4. ## Known Model & App Limitations
    ### Model Limitations
