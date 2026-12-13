@@ -84,6 +84,11 @@ streamlit run app.py
 | 7 | 1,028 | 1,022 | 99.42% | 2 (3), 9 (2), 1 (1) |
 | 8 | 974 | 962 | 98.77% | 0 (2), 2 (2), 3 (2), 5 (2), 7 (2), 9 (2) |
 | 9 | 1,009 | 993 | 98.41% | 5 (7), 4 (3), 7 (3), 1 (2) |
+
+### App desktop and result
+<img width="1366" height="768" alt="Screenshot (43)" src="https://github.com/user-attachments/assets/7ccabb65-9d17-4410-aa8a-bb60a5166667" />
+<img width="1366" height="768" alt="Screenshot (42)" src="https://github.com/user-attachments/assets/e2c3cb2a-6314-47d1-8d7b-76c93c5874f2" />
+
 4. ## Known Model & App Limitations
    ### Model Limitations
    * **Center-of-Mass & Scale Sensitivity:** MNIST images are centered by center-of-mass and fitted inside a 20×20 box within a 28×28 frame. Off-center, tilted, or very small/large strokes reduce prediction accuracy.
