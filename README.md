@@ -69,6 +69,7 @@ streamlit run app.py
 3. ## Evaluation Metrics (10,000 Test Images)
    * **Overall Test Accuracy:** 99.13% (9,913 / 10,000 correct predictions: 87 total misclassifications)
    * **Per-Class Performance Breakdown:**
+
 | Digit | Support | Correct | Recall | Most Frequent Misclassification |
 |:-----:|--------:|--------:|------:|---------------------------------|
 | 0 | 980 | 976 | 99.59% | 2 (2), 1 (1), 7 (1) |
