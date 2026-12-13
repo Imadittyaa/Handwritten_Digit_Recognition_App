@@ -91,7 +91,7 @@ streamlit run app.py
    * **Single-Digit Input Only:** The drawing canvas processes the entire 280×280 frame as a single digit; it cannot segment or read multi-digit numbers (e.g., 25 or 100).
    * **Fixed Brush & Resolution Downsampling**: Resizing a 280×280 canvas down to 28×28 (10× downscale) can blur thin strokes or merge tight loops (such as in 6, 8, or 9) if the brush width is too thick or too thin.
    * **Input Device Variance:** Drawing with a mouse or trackpad often produces shakier strokes than pen-on-paper MNIST samples, which can lower confidence compared to touchscreens or styluses.
-   * **Cold-Start Latency on Free Cloud Tiers:** Loading TensorFlow on free hosting tiers (such as Streamlit Community Cloud) may take 15–30 seconds on initial container wake-up.5.
+   * **Cold-Start Latency on Free Cloud Tiers:** Loading TensorFlow on free hosting tiers (such as Streamlit Community Cloud) may take 15–30 seconds on initial container wake-up.
 5. ## Out-of-Scope & Where It Should Not Be Used
    * **High-Stakes or Automated OCR:** Not suitable for banking checks, medical forms, legal documents, or postal automation where misreads carry financial, legal, or safety impact.
    * **Real-World Scene / Camera Images:** Not designed for photographed documents, license plates, receipts, or noisy backgrounds without dedicated segmentation and lighting normalization.
