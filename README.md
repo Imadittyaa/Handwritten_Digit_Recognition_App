@@ -4,6 +4,8 @@ An interactive computer vision web application built with **TensorFlow/Keras** a
 
 ---
 
+app link: https://handwrittendigitrecognitionapp-99999999.streamlit.app/
+
 ## Features
 - **Interactive Drawing Canvas:** Draw digits smoothly on a 280×280 web canvas powered by `streamlit-drawable-canvas`.
 - **Real-Time Inference:** Downsamples, grayscale-converts, and normalizes user strokes to `28 × 28 × 1` before running inference on `digit_model.keras`.
