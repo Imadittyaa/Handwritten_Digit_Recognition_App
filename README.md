@@ -26,20 +26,23 @@ Hand_Digit_Recommendation/
 Clone the repository:
 
 Bash
-```git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
+```
+git clone [https://github.com/](https://github.com/)<your-username>/<your-repo-name>.git
 cd <your-repo-name>
 ```
 Create and activate a virtual environment (recommended):
-
 Bash
-```python -m venv venv
 ```
+python -m venv venv
+```
+
 ## Windows:
 ```
 venv\Scripts\activate
 ```
 ## macOS/Linux:
-```source venv/bin/activate
+```
+source venv/bin/activate
 ```
 
 Install dependencies:
@@ -66,7 +69,7 @@ streamlit run app.py
 3. ## Evaluation Metrics (10,000 Test Images)
    * **Overall Test Accuracy:** 99.13% (9,913 / 10,000 correct predictions: 87 total misclassifications)
    * **Per-Class Performance Breakdown:**
-     | Digit | Support | Correct | Recall | Most Frequent Misclassification |
+| Digit | Support | Correct | Recall | Most Frequent Misclassification |
 |:-----:|--------:|--------:|------:|---------------------------------|
 | 0 | 980 | 976 | 99.59% | 2 (2), 1 (1), 7 (1) |
 | 1 | 1,135 | 1,130 | 99.56% | 8 (2), 3 (1), 5 (1), 6 (1) |
