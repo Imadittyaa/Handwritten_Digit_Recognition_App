@@ -12,8 +12,8 @@ st.info("**Note:** Clear, well-centered digits drawn inside the canvas typically
 
 @st.cache_resource
 def load_model():
-    model_path=os.path.join(os.path.dirname(__file__),'model','digit_recognizer.keras')
-    return tf.keras.models.load_model(model_path)
+    MODEL_PATH=os.path.join(os.path.dirname(__file__),'model','digit_recognizer.keras')
+    return tf.keras.models.load_model(MODEL_PATH)
 
 model = load_model()
 
